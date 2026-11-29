@@ -1,0 +1,23 @@
+{
+  "name": "primary",
+  "version": "1.0.0",
+  "description": "An interactive, scroll-driven product case study on Rapido ride safety and new feature ideas, by Rakshita.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rakshita2012/Rapido-case-study.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rakshita2012/Rapido-case-study/issues"
+  },
+  "homepage": "https://github.com/rakshita2012/Rapido-case-study#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}

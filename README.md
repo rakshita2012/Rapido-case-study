@@ -5,7 +5,9 @@ An interactive, scroll-driven product case study on Rapido ride safety and new f
 - Single file: `index.html` (open in a browser or host on any static host)
 - Uses three.js and GSAP from a CDN
 
-Live: https://claude.ai/artifact/ApmuWvUsasLdBLwHvPK77j
+Live: https://rapido-case-study-6n1hv7i4s-rd-394a.vercel.app/
+
+Portfolio: https://rakshitasportdolio.vercel.app/
 
 ## Slide deck
 

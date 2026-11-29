@@ -6,3 +6,7 @@ An interactive, scroll-driven product case study on Rapido ride safety and new f
 - Uses three.js and GSAP from a CDN
 
 Live: https://claude.ai/artifact/ApmuWvUsasLdBLwHvPK77j
+
+## Slide deck
+
+[Rapido_Case_Study_Deck.pdf](Rapido_Case_Study_Deck.pdf) — the full case-study deck, also linked from a button in the page.
